@@ -17,7 +17,7 @@ Supports full **CRUD operations**, **input validation**, **duplicate prevention*
 ---
 
 ## Requirements
-- [.NET 8 SDK](https://dotnet.microsoft.com/download/dotnet/8.0)
+- [.NET 8 SDK](https://dotnet.microsoft.com/en-us/download)
 - Visual Studio 2022 / Visual Studio Code
 
 ---
@@ -27,7 +27,7 @@ Supports full **CRUD operations**, **input validation**, **duplicate prevention*
 1. Clone the repository:
    ```bash
    git clone https://github.com/GreatSausage/PizzaApi.git
-   cd pizza-api
+   cd pizzaapi
    ```
 
 2. Restore Dependencies:
